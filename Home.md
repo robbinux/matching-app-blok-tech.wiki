@@ -1,8 +1,8 @@
 Welkom in mijn Wiki van Blok Tech. In deze wiki kan je de voortgang zien van mijn onderzoek en concepten.
 
-# Inhoudsopgave:
+## Inhoudsopgave:
 
-## Reading
+### Reading
 
 * Objects and Arrays
 * The Document Object Model
@@ -10,18 +10,18 @@ Welkom in mijn Wiki van Blok Tech. In deze wiki kan je de voortgang zien van mij
 * Handling Events
 * HTTP and Forms
 
-## Tools
+### Tools
 
 * Template engines
 * Git strategy
 * The world of development tooling
 * Linters & Formatters
 
-## Research
+### Research
 
-## Concept
+### Concept
 * Jobstories, Requirements, Concept & Wireframes
 
-## Front-End
+### Front-End
 * Codeplan
 * Progress Session
