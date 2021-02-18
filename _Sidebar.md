@@ -1,6 +1,6 @@
 Home
 
-## Reading
+## Reading 📚
 
 * Objects and Arrays
 * The Document Object Model
@@ -8,18 +8,18 @@ Home
 * Handling Events
 * HTTP and Forms
 
-## Tools
+## Tools 🔧
 
 * Template engines
 * Git strategy
 * The world of development tooling
 * Linters & Formatters
 
-## Research
+## Research 🧬
 
-## Concept
+## Concept ✏️
 * Jobstories, Requirements, Concept & Wireframes
 
-## Front-End
+## Front-End 😎
 * Codeplan
 * Progress Session
