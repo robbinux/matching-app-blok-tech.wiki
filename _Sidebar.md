@@ -18,7 +18,7 @@ Home
 ## Research 🧬
 
 ## Concept ✏️
-* Jobstories | Requirements | Concept & Wireframes
+* [Job Stories | Requirements | Concept & Wireframes](https://github.com/robbinux/matching-app-blok-tech/wiki/Jobstories-%7C-Requirements-%7C-Concept-&-Wireframes)
 
 ## Front-End 😎
 * Codeplan
