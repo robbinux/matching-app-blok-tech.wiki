@@ -18,7 +18,7 @@ Home
 ## Research 🧬
 
 ## Concept ✏️
-* Jobstories, Requirements, Concept & Wireframes
+* Jobstories | Requirements | Concept & Wireframes
 
 ## Front-End 😎
 * Codeplan
