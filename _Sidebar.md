@@ -22,4 +22,3 @@ Home
 
 ## Front-End 😎
 * Codeplan
-* Progress Session
