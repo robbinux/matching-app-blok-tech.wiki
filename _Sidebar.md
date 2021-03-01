@@ -5,6 +5,7 @@ Home
 
 ## Tools 🔧
 * Template Engines
+* Linters
 
 ## Front-End 😎
 * [Code Plan](https://github.com/robbinux/matching-app-blok-tech/wiki/Code-Plan)
