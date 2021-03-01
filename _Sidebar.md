@@ -2,13 +2,11 @@ Home
 
 ## Concept ✏️
 * [Job Stories | Requirements | Concept & Wireframes](https://github.com/robbinux/matching-app-blok-tech/wiki/Jobstories-%7C-Requirements-%7C-Concept-&-Wireframes)
+* [Code Plan](https://github.com/robbinux/matching-app-blok-tech/wiki/Code-Plan)
 
 ## Tools 🔧
 * Template Engines
 * Linters
-
-## Front-End 😎
-* [Code Plan](https://github.com/robbinux/matching-app-blok-tech/wiki/Code-Plan)
 
 ## Research 📚
 * Objects and Arrays
