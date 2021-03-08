@@ -8,7 +8,7 @@ Home
 * Template Engines
 * Linters and Formatters
 
-## Research Front-End 📚
+## Research & Front-End 📚
 * [Objects and Arrays](https://github.com/robbinux/matching-app-blok-tech/wiki/Objects-and-Arrays)
 * [The Document Object Model](https://github.com/robbinux/matching-app-blok-tech/wiki/The-Document-Object-Model)
 * [JavaScript and the Browser](https://github.com/robbinux/matching-app-blok-tech/wiki/JavaScript-and-the-Browser)
