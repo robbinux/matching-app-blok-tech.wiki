@@ -9,7 +9,7 @@ Home
 * Linters and Formatters
 
 ## Research 📚
-* Objects and Arrays
+* [Objects and Arrays](https://github.com/robbinux/matching-app-blok-tech/wiki/Objects-and-Arrays)
 * The Document Object Model
 * JavaScript and the Browser
 * Handling Events
