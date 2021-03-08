@@ -14,5 +14,5 @@ Home
 * [JavaScript and the Browser](https://github.com/robbinux/matching-app-blok-tech/wiki/JavaScript-and-the-Browser)
 * [Handling Events](https://github.com/robbinux/matching-app-blok-tech/wiki/Handling-Events)
 * [HTTP and Forms](https://github.com/robbinux/matching-app-blok-tech/wiki/HTTP-and-Forms)
-* High-Order Functions
+* [High-Order Functions](https://github.com/robbinux/matching-app-blok-tech/wiki/High-Order-Functions)
 
