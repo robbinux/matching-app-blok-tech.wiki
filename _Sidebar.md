@@ -6,7 +6,7 @@ Home
 
 ## Tools 🔧
 * Template Engines
-* Linters
+* Linters and Formatters
 
 ## Research 📚
 * Objects and Arrays
@@ -14,4 +14,5 @@ Home
 * JavaScript and the Browser
 * Handling Events
 * [HTTP and Forms](https://github.com/robbinux/matching-app-blok-tech/wiki/HTTP-and-Forms)
+* High-Order Functions
 
