@@ -17,7 +17,7 @@ Home
 * [High-Order Functions](https://github.com/robbinux/matching-app-blok-tech/wiki/High-Order-Functions)
 * [Progressive Enhancement](https://github.com/robbinux/matching-app-blok-tech/wiki/Progressive-Enhancement)
 * [Scope](https://github.com/robbinux/matching-app-blok-tech/wiki/Scope)
-* Context
+* [Context](https://github.com/robbinux/matching-app-blok-tech/wiki/Context)
 * Hoisting
 * Closures
 
