@@ -8,11 +8,12 @@ Home
 * Template Engines
 * Linters and Formatters
 
-## Research & Front-End 📚
+## Front-End 📚
 * [Objects and Arrays](https://github.com/robbinux/matching-app-blok-tech/wiki/Objects-and-Arrays)
 * [The Document Object Model](https://github.com/robbinux/matching-app-blok-tech/wiki/The-Document-Object-Model)
 * [JavaScript and the Browser](https://github.com/robbinux/matching-app-blok-tech/wiki/JavaScript-and-the-Browser)
 * [Handling Events](https://github.com/robbinux/matching-app-blok-tech/wiki/Handling-Events)
 * [HTTP and Forms](https://github.com/robbinux/matching-app-blok-tech/wiki/HTTP-and-Forms)
 * [High-Order Functions](https://github.com/robbinux/matching-app-blok-tech/wiki/High-Order-Functions)
+* Progressive Enhancement and Disclosure
 
