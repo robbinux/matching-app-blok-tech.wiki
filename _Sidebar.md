@@ -18,6 +18,6 @@ Home
 * [Progressive Enhancement](https://github.com/robbinux/matching-app-blok-tech/wiki/Progressive-Enhancement)
 * [Scope](https://github.com/robbinux/matching-app-blok-tech/wiki/Scope)
 * [Context](https://github.com/robbinux/matching-app-blok-tech/wiki/Context)
-* Hoisting
+* [Hoisting](https://github.com/robbinux/matching-app-blok-tech/wiki/Hoisting)
 * Closures
 
