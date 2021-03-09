@@ -15,5 +15,5 @@ Home
 * [Handling Events](https://github.com/robbinux/matching-app-blok-tech/wiki/Handling-Events)
 * [HTTP and Forms](https://github.com/robbinux/matching-app-blok-tech/wiki/HTTP-and-Forms)
 * [High-Order Functions](https://github.com/robbinux/matching-app-blok-tech/wiki/High-Order-Functions)
-* Progressive Enhancement and Disclosure
+* [Progressive Enhancement](https://github.com/robbinux/matching-app-blok-tech/wiki/Progressive-Enhancement)
 
