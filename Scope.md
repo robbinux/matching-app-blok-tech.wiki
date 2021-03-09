@@ -1,11 +1,11 @@
-De scope in JavaScript defineert tot welke variabele je toegang hebt.
+De scope in JavaScript definieert tot welke variabele je toegang hebt.
 Er zijn twee soorten scopes:
 
 * Global scope
 * Local scope
 
 ## Global scope
-Een variable met een global scope is beschikbaar door je hele code. Zowel binnen als buiten functies. Als je nou wilt dat een variabele ook beschikbaar is buiten je scope zal je de variabele buiten je functies moeten defineren.
+Een variable met een global scope is beschikbaar door je hele code. Zowel binnen als buiten functies. Als je nou wilt dat een variabele ook beschikbaar is buiten je scope zal je de variabele buiten je functies moeten definiëren.
 
 Een voorbeeld:
 ```
@@ -29,7 +29,7 @@ Als een je de variabele een local scope geeft is deze alleen zichtbaar voor een 
 * Block scope
 
 ### Function scope
-De function scope defineerd de scope van een variable binnen de functie waarin deze is geschreven. Als je dus een variabele aanmaakt in een functie is deze alleen te gebruiken binnen diezelfde functie.
+De function scope definieert de scope van een variabele binnen de functie waarin deze is geschreven. Als je dus een variabele aanmaakt in een functie is deze alleen te gebruiken binnen diezelfde functie.
 
 Een voorbeeld:
 ```
@@ -45,7 +45,7 @@ someFunction();
 Zoals je ziet lukt het niet om de variabele te loggen buiten de functie.
 
 ### Block scope
-Een block scope is de scope die je krijgt bij het defineren van een variable binnen een block. Wanneer je dit doet zal de variabele alleen beschikbaar zijn binnen dat blok.
+Een block scope is de scope die je krijgt bij het definiëren van een variable binnen een block. Wanneer je dit doet zal de variabele alleen beschikbaar zijn binnen dat blok.
 
 Een voorbeeld:
 ```
