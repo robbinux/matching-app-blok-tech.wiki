@@ -2,7 +2,7 @@ Home
 
 ## Concept ✏️
 * [Job Stories | Requirements | Concept & Wireframes](https://github.com/robbinux/matching-app-blok-tech/wiki/Jobstories-%7C-Requirements-%7C-Concept-&-Wireframes)
-* [https://github.com/robbinux/matching-app-blok-tech/wiki/Benchmarking](Benchmarking)
+* [Benchmarking](https://github.com/robbinux/matching-app-blok-tech/wiki/Benchmarking)
 * [Code Plan](https://github.com/robbinux/matching-app-blok-tech/wiki/Code-Plan)
 
 ## Tools 🔧
