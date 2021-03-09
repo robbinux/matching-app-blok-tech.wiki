@@ -9,16 +9,16 @@ Een variable met een global scope is beschikbaar door je hele code. Zowel binnen
 
 Een voorbeeld:
 ```
-const globalScopeVariable = 'This value has a global scope';
+const globalScopeVariable = 'Dit is een global scope';
 const someFunction = () => {
     console.log(globalScopeVariable);
 }
 
 console.log(globalScopeVariable);
-// This value has a global scope
+// Dit is een global scope
 
 someFunction();
-// This value has a global scope
+// Dit is een global scope
 ```
 Op deze manier kan je de variable overal gebruiken in je code.
 
@@ -34,13 +34,13 @@ De function scope definieert de scope van een variabele binnen de functie waarin
 Een voorbeeld:
 ```
 const someFunction = () => {
-    const localScopeVariable = 'This value has a local scope';
+    const localScopeVariable = 'Deze waarde heeft een local scope';
     console.log(localScopeVariable);
 }
 console.log(localScopeVariable);
 // Error: localScopeVariable is not defined
 someFunction();
-// This value has a local scope
+// Deze waarde heeft een local scope
 ```
 Zoals je ziet lukt het niet om de variabele te loggen buiten de functie.
 
@@ -60,7 +60,7 @@ console.log(constVariable);
 console.log(letVariable);
 // Error: letVariable is not defined
 console.log(varVariable);
-// var variabl
+// var variable
 ```
 
 ## Bronnen
