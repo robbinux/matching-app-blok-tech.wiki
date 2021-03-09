@@ -65,5 +65,8 @@ console.log(varVariable);
 
 ## Bronnen
 
+JavaScript Scope. (z.d.). W3schools. Geraadpleegd op 7 maart 2021, van https://www.w3schools.com/js/js_scope.asp
+
 Ahmed, H. (2019, 8 juli). Understanding Scope in JavaScript. Scotch. https://scotch.io/tutorials/understanding-scope-in-javascript
+
 Pavlutin, D. (2020, 24 april). A Simple Explanation of Scope in JavaScript. Dmitri Pavlutin Blog. https://dmitripavlutin.com/javascript-scope/
