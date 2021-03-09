@@ -19,5 +19,4 @@ Home
 * [Scope](https://github.com/robbinux/matching-app-blok-tech/wiki/Scope)
 * [Context](https://github.com/robbinux/matching-app-blok-tech/wiki/Context)
 * [Hoisting](https://github.com/robbinux/matching-app-blok-tech/wiki/Hoisting)
-* Closures
-
+* [Closure](https://github.com/robbinux/matching-app-blok-tech/wiki/Closure)
