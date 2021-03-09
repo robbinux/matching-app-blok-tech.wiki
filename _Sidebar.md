@@ -16,4 +16,8 @@ Home
 * [HTTP and Forms](https://github.com/robbinux/matching-app-blok-tech/wiki/HTTP-and-Forms)
 * [High-Order Functions](https://github.com/robbinux/matching-app-blok-tech/wiki/High-Order-Functions)
 * [Progressive Enhancement](https://github.com/robbinux/matching-app-blok-tech/wiki/Progressive-Enhancement)
+* Scope
+* Context
+* Hoisting
+* Closures
 
