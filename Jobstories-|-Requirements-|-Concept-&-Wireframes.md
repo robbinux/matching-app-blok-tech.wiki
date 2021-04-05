@@ -5,19 +5,23 @@
 3) Wanneer ik aan het ondernemen ben wil ik **ondernemers uit dezelfde branche ontmoeten** zodat ik met ze kan samenwerken en meer kan bereiken.
 4) Wanneer ik aan het ondernemen ben wil ik andere **ondernemers** ontmoeten zodat ik hen **als voorbeeld kan gebruiken**.
 5) Wanneer ik aan het ondernemen ben wil ik andere ondernemers ontmoeten zodat ik **potentiële investeerders** kan vinden.
+6) Wanneer ik de app gebruik wil ik kunnen aangeven wat voor ondernemer ik ben zodat andere ondernemers kunnen zien of ze bij mij passen.
+
+## Gekozen Job Story:
+Er is gekozen voor Job Story 6:
+
+### Wanneer ik de app gebruik wil ik kunnen aangeven wat voor ondernemer ik ben zodat andere ondernemers kunnen zien of ze bij mij passen.
+
+Voor deze Job Story zal een een functie worden uitgewerkt waarmee je een profiel kan aanmaken. 
 
 ## Eisen / Requirements list: 
--	Je moet andere ondernemers kunnen vinden
--	Je moet kunnen chatten met andere ondernemers
 -	Je moet kunnen laten zien in welke fase je op het moment zit in het ondernemen
 -	Je moet kunnen laten zien hoelang je al onderneemt
--	Je moet kunnen filteren op de duur dat mensen ondernemen.
 -	Je moet kunnen laten zien in welke branche je zit
--	Je moet kunnen filteren op je branche
 -	Je moet kunnen laten zien hoe groot je onderneming is
--	Je moet kunnen filteren op hoe groot de onderneming is
 
 ## Concept (UpStart):
+Volledige concept (let op deze wordt dus niet volledig uitgewerkt):
 
 UpStart is een online platform gericht op jonge ondernemers van 18-34 jaar. De app helpt je bij het vinden van ondernemers uit jouw branche. Zo kan je samenwerkingen aangaan, advies verkrijgen en samen verder groeien. De naam UpStart komt van een bekende term uit de doelgroep: 'Start-Up'.
 
