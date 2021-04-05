@@ -15,6 +15,10 @@ Er is gekozen voor Job Story 6:
 Voor deze Job Story zal een een functie worden uitgewerkt waarmee je een profiel kan aanmaken. 
 
 ## Eisen / Requirements list: 
+Voor de profiel aanmaak feature zijn de volgende eisen opgesteld: 
+
+-       Je moet je naam kunnen opgeven
+-       Je moet je naam van je onderneming kunnen opgeven
 -	Je moet kunnen laten zien in welke fase je op het moment zit in het ondernemen
 -	Je moet kunnen laten zien hoelang je al onderneemt
 -	Je moet kunnen laten zien in welke branche je zit
