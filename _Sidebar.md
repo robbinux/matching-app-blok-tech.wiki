@@ -9,7 +9,7 @@ Home
 * [Code Standards](https://github.com/robbinux/matching-app-blok-tech/wiki/Code-Standards)
 * [Database Structure](https://github.com/robbinux/matching-app-blok-tech/wiki/Database-Structure)
 
-## Tools 🔧
+## Tools & Research 🔧
 * [Github](https://github.com/robbinux/matching-app-blok-tech/wiki/Github)
 * [Command Line](https://github.com/robbinux/matching-app-blok-tech/wiki/Commandline)
 * [Template Engines](https://github.com/robbinux/matching-app-blok-tech/wiki/Template-Engines)
