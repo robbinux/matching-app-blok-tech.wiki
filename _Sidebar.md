@@ -3,13 +3,20 @@ Home
 ## Concept ✏️
 * [Job Stories | Requirements | Concept](https://github.com/robbinux/matching-app-blok-tech/wiki/Jobstories-%7C-Requirements-%7C-Concept-&-Wireframes)
 * [Benchmarking](https://github.com/robbinux/matching-app-blok-tech/wiki/Benchmarking)
+* [Wireframe / Interface](https://github.com/robbinux/matching-app-blok-tech/wiki/Wireframes)
+* [Design](https://github.com/robbinux/matching-app-blok-tech/wiki/Design)
 * [Code Plan](https://github.com/robbinux/matching-app-blok-tech/wiki/Code-Plan)
+* [Code Standards](https://github.com/robbinux/matching-app-blok-tech/wiki/Code-Standards)
+* [Database Structure](https://github.com/robbinux/matching-app-blok-tech/wiki/Database-Structure)
 
 ## Tools 🔧
+* [Github](https://github.com/robbinux/matching-app-blok-tech/wiki/Github)
+* [Command Line](https://github.com/robbinux/matching-app-blok-tech/wiki/Commandline)
 * [Template Engines](https://github.com/robbinux/matching-app-blok-tech/wiki/Template-Engines)
-* Linters and Formatters
+* [Deployment (Heroku)](https://github.com/robbinux/matching-app-blok-tech/wiki/Deployment)
+* [Linters and Formatters](https://github.com/robbinux/matching-app-blok-tech/wiki/Linters-and-Formatters)
 
-## Front-End 📚
+## Front-End Research 📚
 * [Objects and Arrays](https://github.com/robbinux/matching-app-blok-tech/wiki/Objects-and-Arrays)
 * [The Document Object Model](https://github.com/robbinux/matching-app-blok-tech/wiki/The-Document-Object-Model)
 * [JavaScript and the Browser](https://github.com/robbinux/matching-app-blok-tech/wiki/JavaScript-and-the-Browser)
