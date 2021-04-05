@@ -5,7 +5,7 @@ Welkom in mijn Wiki van Blok Tech. In deze wiki kan je de voortgang zien van mij
 
 ***
 
-** Geschreven door: **
+**Geschreven door:**
 * Robbin Jansen
 * Tech 3b
 * 10-3-2021
