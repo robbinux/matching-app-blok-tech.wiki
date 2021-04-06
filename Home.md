@@ -1,6 +1,11 @@
 <img src="https://github.com/robbinux/matching-app-blok-tech/blob/main/images/banner-upstart-readme-01.jpg" alt="banner">
 
-Welkom in mijn Wiki van Blok Tech. In deze wiki kan je de voortgang zien van mijn onderzoek en concepten.
+***
+
+
+Welkom in mijn Wiki van UpStart (Blok Tech)! 
+
+In deze wiki kan je de voortgang zien van mijn onderzoek en concepten.
 
 
 ***
