@@ -3,7 +3,7 @@
 ***
 
 
-Welkom in mijn Wiki van UpStart (Blok Tech)! 
+Welkom in de Wiki van UpStart (Blok Tech)! 
 
 In deze wiki kan je de voortgang zien van mijn onderzoek en concepten.
 
