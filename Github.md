@@ -1,6 +1,6 @@
 Voor de documentatie van mijn Matching App heb ik onderzoek gedaan welke onderdelen niet mogen ontbreken in de repository.
 
-Na het vergelijken van meerdere repo's ben ik tot de conclusie gekomen dat dezen zaken niet mogen ontbreken:
+Na het vergelijken van meerdere repo's ben ik tot de conclusie gekomen dat de volgende zaken niet mogen ontbreken:
 
 ## Algemene zaken
 * README.md
