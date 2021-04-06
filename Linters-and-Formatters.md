@@ -44,6 +44,8 @@ echo {}> .prettierrc.json
 npx prettier --write
 ```
 
+## Toepassing
+Binnen UpStart heb ik alleen gebruik gemaakt van ESLint. Ik heb even geprobeerd te werken met prettier maar ik vond het hierbij te risicovol dat mijn code zomaar werd gewijzigd. Wel heb ik erop gelet dat mijn code zoveel mogelijk voldoet aan de [codestandaarden](https://github.com/robbinux/matching-app-blok-tech/wiki/Code-Standards)
 
 ***
 ## Bronnen
