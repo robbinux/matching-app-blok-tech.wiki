@@ -33,7 +33,7 @@ npm install --save-dev --save-exact prettier
 ```
 2. Maak een prettier json file aan:
 ```
-prettierrc.json
+echo {}> .prettierrc.json
 ```
 3. Maak een prettier ignore file aan:
 ```
