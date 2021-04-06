@@ -24,3 +24,9 @@ Ook gratis net als Tinder.
 Parship is een date platform dat al langer bestaat en ook vrij groot is. Het platform is bedoeld voor serieuze relaties onder hoog opgeleiden.
 
 Parship is in tegensteling tot Happn en Tinder niet gratis en richt zich op een ouder publiek.
+
+## Conclusie
+Uit de Tinder app wil ik vooral een deel van de vormgeving meenemen.
+Zo zou ik de buttons onderin willen gebruiken als navigatie.
+
+Daarnaast vind ik het bij Happn interessant hoe er met de locaties van de gebruiker wordt omgegaan. Dit zou ik ook in een later stadium bij UpStart willen implementeren zodat gebruikers ook worden gestimuleerd om in de fysieke wereld met elkaar in contact te komen.
