@@ -11,7 +11,7 @@ console.log(this)
 
 De context is het object dat de code bevat die op dat moment wordt uitgevoerd.
 
-Een simpeler voorbeeld:
+Nog een voorbeeld:
 ```js
 const test = {
   prop: 42,
